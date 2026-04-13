@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+	background: #040907;
+}
+
+body {
+	background: #040907;
+	color: #e0ffe0;
+	font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+
+::-webkit-scrollbar {
+	width: 8px;
+	background: #0a1a13;
+}
+::-webkit-scrollbar-thumb {
+	background: #19411f;
+	border-radius: 8px;
+}
+
+.neon {
+	text-shadow: 0 0 8px #a3e635, 0 0 16px #bef264, 0 0 24px #65a30d;
+}
+
+.glass {
+	background: rgba(16,32,24,0.7);
+}
+.btn-neon {
+	background: linear-gradient(90deg, #19411f 0%, #08130f 100%);
+	color: #e0ffe0;
+	font-weight: 700;
+	border-radius: 1.5rem;
+	box-shadow: 0 0 16px #a3e63544;
+	transition: box-shadow 0.2s;
+	color: #040907;
+	font-weight: 700;
+	border-radius: 1.5rem;
+	box-shadow: 0 0 16px #a3e63544;
+	transition: box-shadow 0.2s;
+}
+.btn-neon:hover {
+	box-shadow: 0 0 32px #a3e63588;
+}
